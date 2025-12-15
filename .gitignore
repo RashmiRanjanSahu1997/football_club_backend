@@ -1,0 +1,15 @@
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+*.log
+staticfiles/           
+media/              
+db.sqlite3
+migrations/
+# Migrations cache only (NOT the migration files)
+**/migrations/__pycache__/
+firebase/
